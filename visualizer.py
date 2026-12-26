@@ -51,7 +51,7 @@ class CFG:
         n = len(self.nodes)
         node_h = max(40, 25 * max(len(nd.instructions) for nd in self.nodes) if self.nodes else 40)
         node_w = 200
-        cols = min(4, n)
+        cols = max(1, min(4, n))
         rows = (n + cols - 1) // cols
         
         positions = {}
